@@ -102,7 +102,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 33575,Alejandro,TABILO,A.TABILO,31,175,CHI,M,29 years-old,(2 June 1997),Left,-,-,https://images.prismic.io/fft-rg-site/aeopBcBOoF08xQGY_20260119_PJ_TabiloAlejandro_US.png,/en-us/players/33575-a.tabilo
 30361,Ekaterina,ALEXANDROVA,E.ALEXANDROVA,32,55,---,F,32 years-old,(15 November 1994),Right,-,-,https://images.prismic.io/fft-rg-site/0195839a-286a-4d80-b5f2-b66e42350099_20240305_PJ_AlexandrovaEkaterina_US.png,/en-us/players/30361-e.alexandrova
 46070,Ignacio,BUSE,I.BUSE,32,419,PER,M,22 years-old,(25 March 2004),Right,-,-,https://images.prismic.io/fft-rg-site/aCoVVidWJ-7kSQwp_46070_G.png,/en-us/players/46070-i.buse
-31399,Frederic,CATTANEO,F.CATTANEO,32,16,FRA,M,47 years-old,(3 December 1978),-,-,-,https://images.prismic.io/fft-rg-site/ah2hbQeQX7-eWfwv_20260601_PJ_CattaneoFrederic_US.png,/en-us/players/31399-f.cattaneo
+31399,Frederic,CATTANEO,F.CATTANEO,32,16,FRA,M,48 years-old,(3 December 1978),-,-,-,https://images.prismic.io/fft-rg-site/ah2hbQeQX7-eWfwv_20260601_PJ_CattaneoFrederic_US.png,/en-us/players/31399-f.cattaneo
 47532,Sara,BEJLEK,S.BEJLEK,33,,CZE,F,20 years-old,(31 January 2006),Left,-,-,https://images.prismic.io/fft-rg-site/aCoYfCdWJ-7kSQxp_47532_G.png,/en-us/players/47532-s.bejlek
 46560,Luca,VAN ASSCHE,L.VAN ASSCHE,33,,FRA,M,22 years-old,(11 May 2004),Right,-,-,https://images.prismic.io/fft-rg-site/aeoo9cBOoF08xQGD_20260118_PJ_VanAsscheLuca_US.png,/en-us/players/46560-l.van-assche
 45447,Arthur,FERY,A.FERY,34,,GBR,M,24 years-old,(12 July 2002),Right,-,-,https://images.prismic.io/fft-rg-site/aeoo2sBOoF08xQFk_20260118_PJ_FeryArthur_US.png,/en-us/players/45447-a.fery
@@ -374,7 +374,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 44612,Gonzalo,BUENO,G.BUENO,183,,PER,M,22 years-old,(3 April 2004),Right,-,-,https://images.prismic.io/fft-rg-site/8e22d6e3-4e62-4dc0-aaa6-2c9a08558506_20210604_PJ_BuenoGonzalo_US.png,/en-us/players/44612-g.bueno
 43804,Jazmin,ORTENZI,J.ORTENZI,185,496,ARG,F,25 years-old,(20 November 2001),Right,-,-,https://images.prismic.io/fft-rg-site/agnvZqYofJOwHTW7_20260517_PJ_OrtenziJazmin_US.png,/en-us/players/43804-j.ortenzi
 21066,Stefano,TRAVAGLIA,S.TRAVAGLIA,185,,ITA,M,34 years-old,(28 December 1991),Right,-,-,https://images.prismic.io/fft-rg-site/aeoo88BOoF08xQGB_20260118_PJ_TravagliaStefano_US.png,/en-us/players/21066-s.travaglia
-18011,Ekaterine,GORGODZE,E.GORGODZE,186,156,GEO,F,34 years-old,(3 December 1991),Left,-,-,https://images.prismic.io/fft-rg-site/agmL66YofJOwHTGf_20260517_PJ_GorgodzeEkaterine_US.png,/en-us/players/18011-e.gorgodze
+18011,Ekaterine,GORGODZE,E.GORGODZE,186,156,GEO,F,35 years-old,(3 December 1991),Left,-,-,https://images.prismic.io/fft-rg-site/agmL66YofJOwHTGf_20260517_PJ_GorgodzeEkaterine_US.png,/en-us/players/18011-e.gorgodze
 42442,Harold,MAYOT,H.MAYOT,186,,FRA,M,24 years-old,(4 February 2002),Right,-,-,https://images.prismic.io/fft-rg-site/aCoPTydWJ-7kSQvf_42442_G.png,/en-us/players/42442-h.mayot
 35854,Sofia,KENIN,S.KENIN,187,67,USA,F,28 years-old,(14 November 1998),Right,-,-,https://images.prismic.io/fft-rg-site/aetakcBOoF08xRza_20260303_PJ_KeninSofia_US.png,/en-us/players/35854-s.kenin
 45454,Jack,PINNINGTON JONES,J.PINNINGTON JONES,188,,GBR,M,23 years-old,(30 March 2003),Right,-,-,https://images.prismic.io/fft-rg-site/0d28cf67-1e7e-4777-a069-935c3a523b1b_20210604_PJ_PinningtonJonesJack_US.png,/en-us/players/45454-j.pinnington-jones
