@@ -1,5 +1,5 @@
 player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age,birth_date,hand,height,weight,image_url,player_card_url
-42776,Diede,DE GROOT,D.DE GROOT,1,7,NED,F,29 years-old,(19 December 1996),-,-,-,https://images.prismic.io/fft-rg-site/ah1ZwgeQX7-eWepU_20260531_PJ_DeGrootDIede_US.png,/en-us/players/42776-d.de-groot
+42776,Diede,DE GROOT,D.DE GROOT,1,7,NED,F,30 years-old,(19 December 1996),-,-,-,https://images.prismic.io/fft-rg-site/ah1ZwgeQX7-eWepU_20260531_PJ_DeGrootDIede_US.png,/en-us/players/42776-d.de-groot
 49290,Tokito,ODA,T.ODA,1,10,JPN,M,20 years-old,(8 May 2006),-,-,-,https://images.prismic.io/fft-rg-site/ah2f9QeQX7-eWfvg_20260601_PJ_OdaTokito_US.png,/en-us/players/49290-t.oda
 38569,Elena,RYBAKINA,E.RYBAKINA,1,,KAZ,F,27 years-old,(17 June 1999),Right,-,-,https://images.prismic.io/fft-rg-site/aetaisBOoF08xRzT_20260302_PJ_RybakinaElena_US.png,/en-us/players/38569-e.rybakina
 47753,Niels,VINK,N.VINK,1,2,NED,M,24 years-old,(6 December 2002),-,-,-,https://images.prismic.io/fft-rg-site/ah2gPweQX7-eWfv5_20260601_PJ_VinkNiels_US.png,/en-us/players/47753-n.vink
@@ -527,7 +527,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 53081,Yannik,ALVAREZ,Y.ALVAREZ,,,PUR,M,18 years-old,(12 October 2008),-,-,-,https://images.prismic.io/fft-rg-site/ahw7MQeQX7-eWdOR_20260530_PJ_AlvarezYannik_US.png,/en-us/players/53081-y.alvarez
 20074,Guido,ANDREOZZI,G.ANDREOZZI,,19,ARG,M,35 years-old,(5 August 1991),Right,-,-,https://images.prismic.io/fft-rg-site/aeoozsBOoF08xQFX_20260118_PJ_AndreozziGuido_US.png,/en-us/players/20074-g.andreozzi
 54748,Michael,ANTONIUS,M.ANTONIUS,,,USA,M,16 years-old,(1 January 2010),Right,-,-,https://images.prismic.io/fft-rg-site/ahw7hAeQX7-eWdOd_20260530_PJ_AntoniusMichael_US.png,/en-us/players/54748-m.antonius
-21189,Shuko,AOYAMA,S.AOYAMA,,28,JPN,F,38 years-old,(19 December 1987),Right,-,-,https://images.prismic.io/fft-rg-site/772451c4-4c13-47fe-99f3-7d166e45d36b_20180524_PJ_AoyamaShuko_US.png,/en-us/players/21189-s.aoyama
+21189,Shuko,AOYAMA,S.AOYAMA,,28,JPN,F,39 years-old,(19 December 1987),Right,-,-,https://images.prismic.io/fft-rg-site/772451c4-4c13-47fe-99f3-7d166e45d36b_20180524_PJ_AoyamaShuko_US.png,/en-us/players/21189-s.aoyama
 31478,Sander,ARENDS,S.ARENDS,,42,NED,M,35 years-old,(9 August 1991),Right,-,-,https://images.prismic.io/fft-rg-site/30042c89-79c7-4b46-bf61-3259ea06a265_20200119_PJ_ArendsSander_US.png,/en-us/players/31478-s.arends
 18516,Marcelo,AREVALO,M.AREVALO,,5,ESA,M,36 years-old,(17 October 1990),Right,-,-,https://images.prismic.io/fft-rg-site/c9a8768d-1c0f-4a88-8bfd-3d053c779e04_20220310_PJ_ArevaloMarcelo_US.png,/en-us/players/18516-m.arevalo
 44411,Theo,ARRIBAGE,T.ARRIBAGE,,13,FRA,M,26 years-old,(9 October 2000),Left,-,-,https://images.prismic.io/fft-rg-site/aDlfhydWJ-7kSuCq_44411_G.png,/en-us/players/44411-t.arribage
@@ -661,7 +661,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 24266,Irina,KHROMACHEVA,I.KHROMACHEVA,,51,---,F,31 years-old,(12 May 1995),Left,-,-,https://images.prismic.io/fft-rg-site/cf711bc2-7e6c-4c3c-9055-957c7ef442df_Khromacheva.png,/en-us/players/24266-i.khromacheva
 17395,Lyudmyla,KICHENOK,L.KICHENOK,,58,UKR,F,34 years-old,(20 July 1992),Right,-,-,https://images.prismic.io/fft-rg-site/aDQZfSdWJ-7kSiIy_17395_G.png,/en-us/players/17395-l.kichenok
 17396,Nadiia,KICHENOK,N.KICHENOK,,96,UKR,F,34 years-old,(20 July 1992),Right,-,-,https://images.prismic.io/fft-rg-site/733c3db0-7d43-4221-bc2b-293f003ea515_20190305_PJ_KichenokNadiia_US.png,/en-us/players/17396-n.kichenok
-40462,Mac,KIGER,M.KIGER,,98,USA,M,27 years-old,(19 December 1998),Right,-,-,,/en-us/players/40462-m.kiger
+40462,Mac,KIGER,M.KIGER,,98,USA,M,28 years-old,(19 December 1998),Right,-,-,,/en-us/players/40462-m.kiger
 21642,Evan,KING,E.KING,,56,USA,M,34 years-old,(25 March 1992),Left,-,-,https://images.prismic.io/fft-rg-site/Zk3CPiol0Zci9WJc_21642_E.KING.png,/en-us/players/21642-e.king
 38367,Vasil,KIRKOV,V.KIRKOV,,59,USA,M,27 years-old,(13 March 1999),Right,-,-,https://images.prismic.io/fft-rg-site/ahHaxrK9tuLqEGOo_20260523_PJ_KirkovVasil_US.png,/en-us/players/38367-v.kirkov
 54747,Dimitar,KISIMOV,D.KISIMOV,,,BUL,M,18 years-old,(11 April 2008),Right,-,-,https://images.prismic.io/fft-rg-site/ahxW0AeQX7-eWdTI_20260530_PJ_KisimovDimitar_US.png,/en-us/players/54747-d.kisimov
