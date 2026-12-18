@@ -136,7 +136,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 35655,Cristina,BUCSA,C.BUCSA,47,11,ESP,F,28 years-old,(1 January 1998),Right,-,-,https://images.prismic.io/fft-rg-site/aDQiuydWJ-7kSiQv_35655_G.png,/en-us/players/35655-c.bucsa
 41715,Thiago Agustin,TIRANTE,TA.TIRANTE,47,281,ARG,M,25 years-old,(10 April 2001),Right,-,-,https://images.prismic.io/fft-rg-site/aeopBsBOoF08xQGZ_20260119_PJ_TiranteThiagoAgustin_US.png,/en-us/players/41715-ta.tirante
 47950,Arthur,GEA,A.GEA,48,,FRA,M,21 years-old,(2 January 2005),Right,-,-,https://images.prismic.io/fft-rg-site/aCshvSdWJ-7kSS7v_47950_G.png,/en-us/players/47950-a.gea
-26436,Barbora,KREJCIKOVA,B.KREJCIKOVA,48,219,CZE,F,30 years-old,(18 December 1995),Right,-,-,https://images.prismic.io/fft-rg-site/ahBAa7K9tuLqEEuN_20260521_PJ_KrejcikovaBarbora_US.png,/en-us/players/26436-b.krejcikova
+26436,Barbora,KREJCIKOVA,B.KREJCIKOVA,48,219,CZE,F,31 years-old,(18 December 1995),Right,-,-,https://images.prismic.io/fft-rg-site/ahBAa7K9tuLqEEuN_20260521_PJ_KrejcikovaBarbora_US.png,/en-us/players/26436-b.krejcikova
 28673,Katie,BOULTER,K.BOULTER,49,286,GBR,F,30 years-old,(1 August 1996),Right,-,-,https://images.prismic.io/fft-rg-site/aDQWridWJ-7kSiF6_28673_G.png,/en-us/players/28673-k.boulter
 44967,Mariano,NAVONE,M.NAVONE,49,,ARG,M,25 years-old,(27 February 2001),Right,-,-,https://images.prismic.io/fft-rg-site/8f32b5e2-4809-4cd7-a959-8e4af30c214d_20240406_PJ_NavoneMariano_US.png,/en-us/players/44967-m.navone
 33031,Magdalena,FRECH,M.FRECH,50,228,POL,F,29 years-old,(15 December 1997),Right,-,-,https://images.prismic.io/fft-rg-site/aDQXvCdWJ-7kSiG-_33031_G.png,/en-us/players/33031-m.frech
@@ -424,7 +424,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 33675,Viktoria,HRUNCAKOVA,V.HRUNCAKOVA,237,130,SVK,F,28 years-old,(11 May 1998),Right,-,-,https://images.prismic.io/fft-rg-site/aghwp6YofJOwHSw__20260515_PJ_HruncakovaViktoria_US.png,/en-us/players/33675-v.hruncakova
 48964,Luisina,GIOVANNINI,L.GIOVANNINI,239,,ARG,F,20 years-old,(8 November 2006),-,-,-,https://images.prismic.io/fft-rg-site/agxi3aYofJOwHXhf_20260519_PJ_GiovanniniLuisina_US.png,/en-us/players/48964-l.giovannini
 44951,Alejandro,MORO CANAS,A.MORO CANAS,241,,ESP,M,26 years-old,(7 December 2000),Right,-,-,https://images.prismic.io/fft-rg-site/aghjtKYofJOwHStw_20260514_PJ_MoroCanasAlejandro_US.png,/en-us/players/44951-a.moro-canas
-42371,Harry,WENDELKEN,H.WENDELKEN,242,423,GBR,M,24 years-old,(18 December 2001),Right,-,-,https://images.prismic.io/fft-rg-site/aftHUcBOoF08xrWT_20190602_PJ_WendelkenHarry_US.png,/en-us/players/42371-h.wendelken
+42371,Harry,WENDELKEN,H.WENDELKEN,242,423,GBR,M,25 years-old,(18 December 2001),Right,-,-,https://images.prismic.io/fft-rg-site/aftHUcBOoF08xrWT_20190602_PJ_WendelkenHarry_US.png,/en-us/players/42371-h.wendelken
 21623,Pierre-Hugues,HERBERT,PH.HERBERT,243,29,FRA,M,35 years-old,(18 March 1991),Right,-,-,https://images.prismic.io/fft-rg-site/aeoo3sBOoF08xQFp_20260118_PJ_HerbertPierreHugues_US.png,/en-us/players/21623-ph.herbert
 6930,Varvara,LEPCHENKO,V.LEPCHENKO,244,,USA,F,40 years-old,(21 May 1986),Left,-,-,https://images.prismic.io/fft-rg-site/aCwXiSdWJ-7kSUlQ_6930_G.png,/en-us/players/6930-v.lepchenko
 36426,Yosuke,WATANUKI,Y.WATANUKI,244,,JPN,M,28 years-old,(12 April 1998),Right,-,-,https://images.prismic.io/fft-rg-site/agh-fqYofJOwHS0H_20260515_PJ_WatanukiYosuke_US.png,/en-us/players/36426-y.watanuki
