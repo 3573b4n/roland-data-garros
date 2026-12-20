@@ -151,7 +151,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 42203,Yuliia,STARODUBTSEVA,Y.STARODUBTSEVA,54,156,UKR,F,26 years-old,(17 February 2000),Right,-,-,https://images.prismic.io/fft-rg-site/aetamcBOoF08xRzi_20260303_PJ_StarodubtsevaYulia_US.png,/en-us/players/42203-y.starodubtseva
 45429,Raphael,COLLIGNON,R.COLLIGNON,55,,BEL,M,24 years-old,(13 January 2002),Right,-,-,https://images.prismic.io/fft-rg-site/aeoopMBOoF08xQEm_20260116_PJ_CollignonRaphael_US.png,/en-us/players/45429-r.collignon
 47931,Jaime,FARIA,J.FARIA,56,457,POR,M,23 years-old,(6 August 2003),Right,-,-,https://images.prismic.io/fft-rg-site/ZksBuyol0Zci9Rk0_47931_J.FARIA.png,/en-us/players/47931-j.faria
-42533,Clara,TAUSON,C.TAUSON,56,102,DEN,F,23 years-old,(21 December 2002),Right,-,-,https://images.prismic.io/fft-rg-site/aDQeuCdWJ-7kSiNv_42533_G.png,/en-us/players/42533-c.tauson
+42533,Clara,TAUSON,C.TAUSON,56,102,DEN,F,24 years-old,(21 December 2002),Right,-,-,https://images.prismic.io/fft-rg-site/aDQeuCdWJ-7kSiNv_42533_G.png,/en-us/players/42533-c.tauson
 42132,Alycia,PARKS,A.PARKS,57,270,USA,F,25 years-old,(31 December 2000),Right,-,-,https://images.prismic.io/fft-rg-site/aDQbaCdWJ-7kSiLD_42132_G.png,/en-us/players/42132-a.parks
 29969,Arthur,RINDERKNECH,A.RINDERKNECH,57,96,FRA,M,31 years-old,(23 July 1995),Right,-,-,https://images.prismic.io/fft-rg-site/aeooxsBOoF08xQFN_20260117_PJ_RinderknechArthur_US.png,/en-us/players/29969-a.rinderknech
 40499,Tomas,MACHAC,T.MACHAC,58,243,CZE,M,26 years-old,(13 October 2000),Right,-,-,https://images.prismic.io/fft-rg-site/aDQVLSdWJ-7kSiFU_40499_G.png,/en-us/players/40499-t.machac
@@ -319,7 +319,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 44112,Giovanni,MPETSHI PERRICARD,G.MPETSHI PERRICARD,143,,FRA,M,23 years-old,(8 July 2003),Right,-,-,https://images.prismic.io/fft-rg-site/aDQSGidWJ-7kSiCZ_44112_G.png,/en-us/players/44112-g.mpetshi-perricard
 43909,Alice,TUBELLO,A.TUBELLO,143,,FRA,F,25 years-old,(30 January 2001),Right,-,-,https://images.prismic.io/fft-rg-site/ZkrsvSol0Zci9Rdf_20240518_PJ_TubelloAlice_US.png,/en-us/players/43909-a.tubello
 51129,Matej,DODIG,M.DODIG,144,,CRO,M,21 years-old,(19 July 2005),Right,-,-,https://images.prismic.io/fft-rg-site/agyJl6YofJOwHYoC_20260519_PJ_DodigMatej_US.png,/en-us/players/51129-m.dodig
-51095,Carol Young Suh,LEE,CYS.LEE,144,317,USA,F,24 years-old,(21 December 2001),Right,-,-,https://images.prismic.io/fft-rg-site/agmMjqYofJOwHTGi_20260517_PJ_LeeCarolYoungSuh_US.PNG,/en-us/players/51095-cys.lee
+51095,Carol Young Suh,LEE,CYS.LEE,144,317,USA,F,25 years-old,(21 December 2001),Right,-,-,https://images.prismic.io/fft-rg-site/agmMjqYofJOwHTGi_20260517_PJ_LeeCarolYoungSuh_US.PNG,/en-us/players/51095-cys.lee
 32437,Andrea,PELLEGRINO,A.PELLEGRINO,145,,ITA,M,29 years-old,(23 March 1997),Right,-,-,https://images.prismic.io/fft-rg-site/agh-jqYofJOwHS0W_20260516_PJ_PellegrinoAndrea_US.png,/en-us/players/32437-a.pellegrino
 42666,Darja,SEMENISTAJA,D.SEMENISTAJA,145,168,LAT,F,24 years-old,(16 September 2002),Left,-,-,https://images.prismic.io/fft-rg-site/agh-e6YofJOwHS0E_20260515_PJ_SemenistajaDarja_US.png,/en-us/players/42666-d.semenistaja
 44472,Pablo,LLAMAS RUIZ,P.LLAMAS RUIZ,146,303,ESP,M,24 years-old,(13 October 2002),Right,-,-,https://images.prismic.io/fft-rg-site/aghxAqYofJOwHSxG_20260515_PJ_LlamasRuizPablo_US.png,/en-us/players/44472-p.llamas-ruiz
@@ -418,7 +418,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 47898,Ella,SEIDEL,E.SEIDEL,231,,GER,F,21 years-old,(14 February 2005),Right,-,-,https://images.prismic.io/fft-rg-site/aCoYmSdWJ-7kSQxq_47898_G.png,/en-us/players/47898-e.seidel
 37989,Maria Lourdes,CARLE,ML.CARLE,232,204,ARG,F,26 years-old,(10 February 2000),Right,-,-,https://images.prismic.io/fft-rg-site/aghjraYofJOwHStp_20260514_PJ_CarleMariaLourdes_US.png,/en-us/players/37989-ml.carle
 24506,Alex,BOLT,A.BOLT,233,,AUS,M,33 years-old,(5 January 1993),Left,-,-,https://images.prismic.io/fft-rg-site/9071cebf-114c-4db2-825d-c31ba9d86535_bolt.a_19579_LR+CUT.png,/en-us/players/24506-a.bolt
-44902,Francesco,MAESTRELLI,F.MAESTRELLI,235,,ITA,M,23 years-old,(21 December 2002),Right,-,-,https://images.prismic.io/fft-rg-site/aeoo5sBOoF08xQFy_20260118_PJ_MaestrelliFrancesco_US.png,/en-us/players/44902-f.maestrelli
+44902,Francesco,MAESTRELLI,F.MAESTRELLI,235,,ITA,M,24 years-old,(21 December 2002),Right,-,-,https://images.prismic.io/fft-rg-site/aeoo5sBOoF08xQFy_20260118_PJ_MaestrelliFrancesco_US.png,/en-us/players/44902-f.maestrelli
 47465,Celine,NAEF,C.NAEF,235,,SUI,F,21 years-old,(25 June 2005),Right,-,-,https://images.prismic.io/fft-rg-site/agh-jKYofJOwHS0U_20260516_PJ_NaefCeline_US.png,/en-us/players/47465-c.naef
 51307,Thomas,FAUREL,T.FAUREL,237,,FRA,M,20 years-old,(21 January 2006),Right,-,-,https://images.prismic.io/fft-rg-site/ZkrsVCol0Zci9Rdc_20240517_PJ_FaurelThomas_US.png,/en-us/players/51307-t.faurel
 33675,Viktoria,HRUNCAKOVA,V.HRUNCAKOVA,237,130,SVK,F,28 years-old,(11 May 1998),Right,-,-,https://images.prismic.io/fft-rg-site/aghwp6YofJOwHSw__20260515_PJ_HruncakovaViktoria_US.png,/en-us/players/33675-v.hruncakova
@@ -538,7 +538,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 38490,Siddhant,BANTHIA,S.BANTHIA,,126,IND,M,26 years-old,(4 August 2000),Right,-,-,,/en-us/players/38490-s.banthia
 54947,Daniel,BARANES,D.BARANES,,,FRA,F,15 years-old,(18 July 2011),-,-,-,,/en-us/players/54947-d.baranes
 24459,Nicolas,BARRIENTOS,N.BARRIENTOS,,88,COL,M,39 years-old,(24 April 1987),Right,-,-,https://images.prismic.io/fft-rg-site/aDQUJSdWJ-7kSiEx_24459_G.png,/en-us/players/24459-n.barrientos
-53108,Victoria Luiza,BARROS,VL.BARROS,,,BRA,F,16 years-old,(21 December 2009),-,-,-,https://images.prismic.io/fft-rg-site/ahw8pQeQX7-eWdPA_20260530_PJ_BarrosVictoriaLuiza_US.png,/en-us/players/53108-vl.barros
+53108,Victoria Luiza,BARROS,VL.BARROS,,,BRA,F,17 years-old,(21 December 2009),-,-,-,https://images.prismic.io/fft-rg-site/ahw8pQeQX7-eWdPA_20260530_PJ_BarrosVictoriaLuiza_US.png,/en-us/players/53108-vl.barros
 5204,Marion,BARTOLI,M.BARTOLI,,,FRA,F,-,,-,-,-,,/en-us/players/5204-m.bartoli
 54072,Mila,BASTIANELLI,M.BASTIANELLI,,,FRA,F,16 years-old,(4 April 2010),-,-,-,,/en-us/players/54072-m.bastianelli
 13358,Ariel,BEHAR,A.BEHAR,,87,URU,M,37 years-old,(12 November 1989),Right,-,-,https://images.prismic.io/fft-rg-site/aDQQBSdWJ-7kSiAe_13358_G.png,/en-us/players/13358-a.behar
