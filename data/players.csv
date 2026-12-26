@@ -328,7 +328,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 38700,Veronika,ERJAVEC,V.ERJAVEC,148,113,SLO,F,26 years-old,(30 December 1999),Right,-,-,https://images.prismic.io/fft-rg-site/aCoFTCdWJ-7kSQuM_38700_G.png,/en-us/players/38700-v.erjavec
 22454,Marton,FUCSOVICS,M.FUCSOVICS,148,,HUN,M,34 years-old,(8 February 1992),Right,-,-,https://images.prismic.io/fft-rg-site/4ad60d55-ccfe-4057-ba74-e9eec85f2461_20240113_PJ_FucsovicsMarton_US.png,/en-us/players/22454-m.fucsovics
 46190,Vilius,GAUBAS,V.GAUBAS,149,,LTU,M,21 years-old,(29 December 2004),Right,-,-,https://images.prismic.io/fft-rg-site/aghs7KYofJOwHSvF_20260515_PJ_GaubasVilius_US.png,/en-us/players/46190-v.gaubas
-33787,Tamara,ZIDANSEK,T.ZIDANSEK,149,345,SLO,F,28 years-old,(26 December 1997),Right,-,-,https://images.prismic.io/fft-rg-site/agh-gKYofJOwHS0J_20260515_PJ_ZidansekTamara_US.png,/en-us/players/33787-t.zidansek
+33787,Tamara,ZIDANSEK,T.ZIDANSEK,149,345,SLO,F,29 years-old,(26 December 1997),Right,-,-,https://images.prismic.io/fft-rg-site/agh-gKYofJOwHS0J_20260515_PJ_ZidansekTamara_US.png,/en-us/players/33787-t.zidansek
 48187,Darwin,BLANCH,D.BLANCH,150,,USA,M,19 years-old,(28 September 2007),Left,-,-,https://images.prismic.io/fft-rg-site/c38bff29-32df-4d41-a15f-f455c995c13a_darwin.png,/en-us/players/48187-d.blanch
 43689,Elsa,JACQUEMOT,E.JACQUEMOT,150,291,FRA,F,23 years-old,(3 May 2003),Right,-,-,https://images.prismic.io/fft-rg-site/ahfeurK9tuLqENTv_20260527_PJ_JacquemotElsa_US.png,/en-us/players/43689-e.jacquemot
 19962,Ajla,TOMLJANOVIC,A.TOMLJANOVIC,151,,AUS,F,33 years-old,(7 May 1993),Right,-,-,https://images.prismic.io/fft-rg-site/aDFboydWJ-7kSgxi_19962_G.png,/en-us/players/19962-a.tomljanovic
@@ -776,7 +776,7 @@ player_id,first_name,last_name,short_name,ranking,ranking_double,country,sex,age
 52995,Jack,SECORD,J.SECORD,,,USA,M,18 years-old,(11 September 2008),Left,-,-,https://images.prismic.io/fft-rg-site/aDxXlrh8WN-LVdGf_52995_G.png,/en-us/players/52995-j.secord
 41611,Ryan,SEGGERMAN,R.SEGGERMAN,,46,USA,M,27 years-old,(6 August 1999),Right,-,-,https://images.prismic.io/fft-rg-site/ahHVprK9tuLqEGOO_20260522_PJ_SeggermanRyan_US.png,/en-us/players/41611-r.seggerman
 53892,Ziga,SESKO,Z.SESKO,,,SLO,M,18 years-old,(27 July 2008),Right,-,-,https://images.prismic.io/fft-rg-site/ahxqfgeQX7-eWdX8_20260530_PJ_SeskoZiga_US.png,/en-us/players/53892-z.sesko
-54478,Yushan,SHAO,Y.SHAO,,,CHN,F,17 years-old,(26 December 2008),-,-,-,https://images.prismic.io/fft-rg-site/ahxqrQeQX7-eWdX9_20260530_PJ_ShaoYushan_US.png,/en-us/players/54478-y.shao
+54478,Yushan,SHAO,Y.SHAO,,,CHN,F,18 years-old,(26 December 2008),-,-,-,https://images.prismic.io/fft-rg-site/ahxqrQeQX7-eWdX9_20260530_PJ_ShaoYushan_US.png,/en-us/players/54478-y.shao
 54690,Mustafa Ege,SIK,ME.SIK,,,AUS,M,17 years-old,(1 September 2009),Left,-,-,https://images.prismic.io/fft-rg-site/ahxObgeQX7-eWdRd_20260530_PJ_EgeSikMustapha_US.png,/en-us/players/54690-me.sik
 7774,Gilles,SIMON,G.SIMON,,,FRA,M,-,,-,-,-,https://images.prismic.io/fft-rg-site/0931d9d3-b4c9-4cd3-b38f-9df4ee98d81e_20200118_PJ_SimonGilles_US.png,/en-us/players/7774-g.simon
 54858,Polina,SKLIAR,P.SKLIAR,,,UKR,F,16 years-old,(24 October 2010),-,-,-,,/en-us/players/54858-p.skliar
